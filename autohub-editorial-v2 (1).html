@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>AutoHub — Automação que impulsiona negócios</title>
+<meta name="claude:search" content="Home da AutoHub, marketplace brasileiro de automações digitais. Hero escuro azul com esfera 3D de cristal sobre um pedestal, ícones de vidro flutuantes de WhatsApp, agenda, IA, CRM e gráfico, e cards AutoAgenda, AutoLeads e AutoCRM. Visual de SaaS de tecnologia.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="AutoHub: marketplace brasileiro de automações digitais para empresas. Automação que impulsiona negócios."><meta property="og:title" content="AutoHub — Automação que impulsiona negócios"><meta name="theme-color" content="#040a1c"><link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=Instrument+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#040a1c;--tx:#f4f7ff;--mut:#9fb0d6;--el:#1f6bff;--el2:#4aa3ff;--ln:rgba(110,160,255,.25);box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:dark}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#040a1c}}
+:root[data-theme="dark"]{--bg:#040a1c}
+*{box-sizing:border-box;margin:0}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+body{background:var(--bg);color:var(--tx);font-family:'Instrument Sans',system-ui,sans-serif;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:rgba(4,10,28,.9);z-index:40}
+h1,h2,h3,.logo{font-family:Archivo,Inter,sans-serif}
+a{color:inherit;text-decoration:none}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:30;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:18px 4.5vw;background:rgba(4,10,28,.55);backdrop-filter:blur(14px)}
+.logo{font-weight:600;font-size:26px;display:flex;gap:10px;align-items:center}
+.A{display:inline-block;width:30px;height:34px;background:linear-gradient(135deg,#5db0ff,#1f6bff);clip-path:polygon(50% 0,100% 100%,76% 100%,50% 38%,24% 100%,0 100%);filter:drop-shadow(0 0 8px #1f6bff)}
+.links{display:flex;gap:44px;font-size:15px}
+.links a{position:relative;padding:6px 0;color:#dbe6ff}
+.links a::after{content:"";position:absolute;left:0;bottom:-2px;height:2px;width:0;background:var(--el2);transition:width .3s}
+.links a:hover::after,.links a.on::after{width:100%}
+.r{display:flex;gap:16px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:15px 30px;border-radius:99px;font-weight:500;font-size:16px;border:1px solid rgba(255,255,255,.35);transition:transform .25s,box-shadow .25s,background .25s;cursor:pointer;color:var(--tx);background:rgba(255,255,255,.02)}
+.btn.p{background:linear-gradient(180deg,#2f86ff,#0f5cff);border-color:transparent;box-shadow:0 0 32px rgba(31,107,255,.6),inset 0 1px 0 rgba(255,255,255,.35)}
+.btn:hover{transform:translateY(-3px);box-shadow:0 10px 38px rgba(31,107,255,.6)}
+.btn.s{padding:12px 24px;font-size:15px}
+.hero{position:relative;overflow:hidden;padding:4vh 4.5vw 6vh;background:radial-gradient(ellipse 60% 60% at 70% 40%,rgba(31,107,255,.28),transparent 70%),radial-gradient(ellipse 80% 50% at 50% 100%,rgba(20,60,160,.35),transparent 70%),linear-gradient(180deg,#030816,#071433)}
+.top{display:grid;grid-template-columns:1fr 1.05fr;align-items:center;min-height:68vh}
+.eyebrow{letter-spacing:.4em;font-size:12px;color:#3d7de0;text-transform:uppercase}
+h1{font-size:clamp(40px,5.6vw,84px);line-height:1.05;margin:24px 0;font-weight:700;letter-spacing:-.02em}
+h1 .g{display:block}h1 .g .wi{background:linear-gradient(90deg,#2f8bff,#4fb0ff);-webkit-background-clip:text;background-clip:text;color:transparent}.wo{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.14em;margin-bottom:-.14em}.wi{display:inline-block;will-change:transform}
+.sub{color:#a9b6d4;font-size:clamp(17px,1.7vw,24px);max-width:560px;line-height:1.5}
+.cta{display:flex;gap:20px;flex-wrap:wrap;margin:38px 0 36px}
+.chips{display:flex;flex-wrap:wrap;color:#b7c4e2;font-size:15px}
+.chips span{display:flex;gap:10px;align-items:center;padding:0 24px;border-left:1px solid var(--ln)}
+.chips span:first-child{padding-left:0;border:0}.chips b{color:var(--el2);font-size:18px}
+#stage{position:relative;height:min(66vh,640px);min-height:340px}
+#stage canvas{position:absolute;inset:0;width:100%!important;height:100%!important}
+.tile{position:absolute;width:clamp(58px,7.2vw,110px);aspect-ratio:1;border-radius:22%;display:grid;place-items:center;background:linear-gradient(145deg,rgba(120,170,255,.28),rgba(20,50,130,.35));border:1px solid rgba(150,200,255,.5);backdrop-filter:blur(8px);box-shadow:0 0 34px rgba(31,107,255,.55),inset 0 1px 0 rgba(255,255,255,.45);color:#cfe6ff;font-weight:600;font-size:clamp(11px,1.3vw,20px);text-align:center;line-height:1.1}
+.tile svg{width:56%;height:56%;stroke:#cfe6ff;fill:none;stroke-width:1.8}
+.tile.wa{background:linear-gradient(145deg,rgba(60,200,110,.3),rgba(20,80,60,.4))}
+.side{position:absolute;right:0;top:6%;bottom:6%;width:11vw;padding:3vh 1.2vw;background:linear-gradient(90deg,transparent,rgba(31,107,255,.14));border-left:1px solid var(--ln);color:rgba(110,160,255,.55);font-family:Archivo;font-weight:600;font-size:clamp(11px,1.4vw,22px);line-height:1.35;transform:perspective(600px) rotateY(-14deg);transform-origin:right}
+.side i{display:block;margin:22vh 0 0;font-style:normal}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:30px;margin-top:2vh;position:relative;z-index:2}
+.gc{display:flex;align-items:center;gap:26px;padding:26px 28px;border-radius:22px;background:linear-gradient(135deg,rgba(40,80,170,.28),rgba(8,20,55,.6));border:1px solid var(--ln);backdrop-filter:blur(12px);transition:transform .3s,border-color .3s,box-shadow .3s;transform-style:preserve-3d}
+.gc:hover{border-color:var(--el2);box-shadow:0 18px 50px rgba(31,107,255,.35)}
+.gc .ic{width:92px;height:92px;flex:none;border-radius:20px;background:linear-gradient(145deg,#4f97ff,#0e2a80);box-shadow:0 10px 30px rgba(31,107,255,.55),inset 0 2px 0 rgba(255,255,255,.4);display:grid;place-items:center;transform:translateZ(30px)}
+.gc .ic svg{width:52%;stroke:#fff;fill:none;stroke-width:1.8}
+.gc div:nth-child(2){flex:1}.gc h3{font-size:22px;font-weight:600}.gc p{color:var(--mut);font-size:15px;margin-top:6px}
+.go{width:46px;height:46px;border-radius:50%;border:1.5px solid var(--el2);display:grid;place-items:center;color:var(--el2);transition:background .25s,color .25s}
+.gc:hover .go{background:var(--el2);color:#041030}
+section.s{padding:11vh 4.5vw}
+h2{font-size:clamp(28px,3.6vw,50px);margin-bottom:14px}
+.lead{color:var(--mut);max-width:620px;line-height:1.6;margin-bottom:40px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:22px}
+.card{background:rgba(14,28,64,.55);border:1px solid var(--ln);border-radius:22px;padding:28px}
+.card h3{margin-bottom:8px}.card p,.card li{color:var(--mut);font-size:15px;line-height:1.5}
+.card li{list-style:none;padding:7px 0;border-bottom:1px solid var(--ln)}
+.tag{display:inline-block;margin-top:14px;font-size:12px;padding:4px 10px;border-radius:99px;border:1px solid var(--ln);color:var(--el2)}
+.ok h3{color:#4ade80}.int h3{color:#fbbf24}.dev h3{color:#94a3b8}
+footer{padding:44px 4.5vw;color:var(--mut);font-size:14px;border-top:1px solid var(--ln);text-align:center}
+.rv{opacity:0;transform:translateY(40px)}
+@media (max-width:900px){.top{grid-template-columns:1fr}.links,.side{display:none}#stage{order:-1;height:340px}.cards{grid-template-columns:1fr}.r .btn:first-child{display:none}.chips span{padding:0 14px}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.rv{opacity:1;transform:none}}
+#pg{position:fixed;top:env(safe-area-inset-top,0px);left:0;right:0;height:2px;background:linear-gradient(90deg,var(--el),var(--el2));transform-origin:0 50%;transform:scaleX(0);z-index:50}
+.gc,.card{position:relative}
+.gc::before,.card::before{content:"";position:absolute;inset:-1px;border-radius:inherit;padding:1px;background:radial-gradient(260px circle at var(--mx,50%) var(--my,50%),rgba(110,185,255,.95),transparent 60%);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;opacity:0;transition:opacity .3s;pointer-events:none}
+.gc:hover::before,.card:hover::before{opacity:1}
+section.s+section.s::before{content:"";position:absolute;top:0;left:10%;right:10%;height:1px;background:linear-gradient(90deg,transparent,var(--el2),transparent);opacity:.5}
+section.s{position:relative}
+.bg{display:none;width:46px;height:46px;border-radius:50%;border:1px solid var(--ln);background:none;flex-direction:column;align-items:center;justify-content:center;gap:6px;cursor:pointer}
+.bg i{width:18px;height:2px;background:#fff;transition:transform .3s}
+.bg[aria-expanded=true] i:first-child{transform:translateY(4px) rotate(45deg)}
+.bg[aria-expanded=true] i:last-child{transform:translateY(-4px) rotate(-45deg)}
+.mm{position:fixed;inset:0;z-index:25;background:rgba(4,10,28,.97);backdrop-filter:blur(18px);display:flex;flex-direction:column;justify-content:center;gap:8px;padding:0 8vw;clip-path:circle(0 at calc(100% - 40px) 40px);visibility:hidden;transition:clip-path .6s cubic-bezier(.7,0,.2,1),visibility 0s .6s}
+.mm.open{clip-path:circle(150% at calc(100% - 40px) 40px);visibility:visible;transition:clip-path .6s cubic-bezier(.7,0,.2,1)}
+.mm a{font:600 34px Archivo,sans-serif;padding:10px 0;color:#dbe6ff}
+.flow{display:flex;align-items:center}
+.fn{flex:none;width:210px;padding:24px;border-radius:22px;border:1px solid var(--ln);background:linear-gradient(145deg,rgba(40,80,170,.3),rgba(8,20,55,.6));backdrop-filter:blur(10px);opacity:.35;transition:opacity .4s,box-shadow .4s,border-color .4s}
+.fn.on{opacity:1;border-color:var(--el2);box-shadow:0 0 40px rgba(31,107,255,.45)}
+.fn b{display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:var(--el);margin-bottom:14px;font-family:Archivo}
+.fn p{color:var(--mut);font-size:14px;margin-top:6px}
+.fl{flex:1;height:2px;min-width:20px;background:rgba(110,160,255,.2);position:relative}
+.fl::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--el),var(--el2));box-shadow:0 0 12px var(--el2);transform:scaleX(var(--p,0));transform-origin:0 50%}
+@media (max-width:900px){.bg{display:flex}.flow{flex-direction:column;align-items:stretch}.fl{width:2px;height:44px;margin:0 auto;flex:none}.fl::after{transform:scaleY(var(--p,0));transform-origin:50% 0}.fn{width:auto}}
+@media (prefers-reduced-motion:reduce){.fn{opacity:1}.fl{--p:1}.mm{transition:none}}
+.ci{width:20px;height:20px;stroke:var(--el2);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.demo{display:grid;grid-template-columns:5fr 7fr;gap:5vw;align-items:start}
+.tabs{display:flex;flex-direction:column;border-top:1px solid var(--ln)}
+.tb{all:unset;box-sizing:border-box;cursor:pointer;display:grid;grid-template-columns:40px 1fr auto;align-items:center;gap:8px;padding:18px 0;border-bottom:1px solid var(--ln);color:var(--mut);transition:color .3s,padding .3s,box-shadow .3s}
+.tb:focus-visible{outline:2px solid var(--el2);outline-offset:2px}
+.tb i{font:500 12px Archivo;font-style:normal;color:var(--el2)}.tb b{font:600 26px Archivo;display:block}.tb em{display:block;font-style:normal;font-size:14px;margin-top:4px}.tb small{font-size:11px;letter-spacing:.12em;text-transform:uppercase;opacity:.7}
+.tb:hover{color:#fff}.tb[aria-selected=true]{color:#fff;padding-left:14px;box-shadow:inset 2px 0 var(--el)}
+.pn{position:sticky;top:90px;border:1px solid var(--ln);border-radius:14px;background:#050d24;overflow:hidden}
+.pb{display:flex;align-items:center;gap:6px;padding:12px 16px;border-bottom:1px solid var(--ln)}.pb span{width:8px;height:8px;border-radius:50%;background:#1d3166}
+.pb em{margin-left:auto;font-style:normal;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--el2);text-align:right}
+.dm{display:none;padding:24px;min-height:400px}.dm.on{display:block}
+.dm h4{font:500 12px Archivo;letter-spacing:.14em;text-transform:uppercase;color:var(--mut);margin-bottom:18px}
+.ag{display:grid;grid-template-columns:repeat(5,1fr);gap:8px}.ag b{font:500 12px Archivo;color:var(--mut);text-align:center}
+.sl{height:48px;border-radius:8px;border:1px solid var(--ln);font-size:12px;display:grid;place-items:center;color:var(--mut);transition:background .4s,color .4s,border-color .4s}
+.sl.bk{background:rgba(31,107,255,.28);border-color:var(--el2);color:#fff}
+.ok{margin-top:22px;font-size:14px;color:#8fe0ae;border-left:2px solid #4ade80;padding-left:12px}
+.msg{max-width:78%;padding:11px 15px;border-radius:14px;font-size:14.5px;margin:12px 0;line-height:1.4}.msg.c{background:#12224d}.msg.b{background:var(--el);margin-left:auto}
+.row{display:grid;grid-template-columns:1fr 90px 100px;gap:14px;align-items:center;padding:15px 0;border-bottom:1px solid var(--ln);font-size:15px}.row small{display:block;color:var(--mut);font-size:12px;margin-top:3px}
+.sc{height:4px;background:#12224d;border-radius:2px}.sc u{display:block;height:100%;background:var(--el2);border-radius:2px}.row em{font-style:normal;font-size:12px;color:var(--el2);text-align:right}
+.bw{border:1px solid var(--ln);border-radius:10px;padding:0 14px 14px;background:#07122e}.bu{display:flex;gap:6px;align-items:center;padding:12px 0}.bu span{width:7px;height:7px;border-radius:50%;background:#1d3166}.bu em{margin-left:12px;font-style:normal;font-size:11px;color:var(--mut)}
+.bh{height:90px;border-radius:8px;background:linear-gradient(120deg,#0f2a7a,#1f6bff)}.b3{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:10px 0}.b3 i{height:70px;border-radius:8px;background:#12224d}.bb{display:inline-block;padding:10px 18px;border-radius:99px;background:var(--el);font-size:13px}
+.kb{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.kc{background:#0a1736;border-radius:10px;padding:12px;min-height:220px}.kc h5{font:500 11px Archivo;letter-spacing:.1em;text-transform:uppercase;color:var(--mut)}
+.ct{background:#13245a;border-radius:8px;padding:11px;font-size:13px;margin-top:10px;position:relative;z-index:1}.ct.mv{border:1px solid var(--el2)}
+.stp{display:grid;grid-template-columns:min(18vw,170px) 1fr auto;gap:24px;align-items:center;padding:30px 0;border-top:1px solid var(--ln)}
+.stp i{font:700 clamp(44px,7vw,96px)/1 Archivo;font-style:normal;color:transparent;-webkit-text-stroke:1px var(--el2)}.stp h3{font-size:clamp(20px,2.4vw,32px)}.stp p{color:var(--mut);margin-top:6px;font-size:15px}.stp small{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--el2)}
+.lg{display:grid;grid-template-columns:repeat(3,1fr);gap:48px}.lg h3{font:600 12px Archivo;letter-spacing:.2em;text-transform:uppercase;display:flex;align-items:center;gap:10px;padding-bottom:14px;border-bottom:1px solid var(--ln)}.lg h3::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--c)}.lg li{list-style:none;padding:12px 0;border-bottom:1px solid rgba(110,160,255,.12);color:var(--mut);font-size:15px}
+.fin{padding:16vh 4.5vw;background:radial-gradient(ellipse 70% 90% at 80% 100%,rgba(31,107,255,.35),transparent 70%);display:flex;justify-content:space-between;align-items:end;gap:40px;flex-wrap:wrap;border-top:1px solid var(--ln)}.fin h2{font-size:clamp(38px,6.5vw,96px);line-height:1;max-width:12ch;margin:0}
+.ft{display:flex;justify-content:space-between;flex-wrap:wrap;gap:24px;text-align:left}.ft a:hover{color:var(--tx)}
+@media (max-width:900px){.demo{grid-template-columns:1fr}.pn{position:static}.tabs{flex-direction:row;overflow-x:auto;border-top:0;gap:6px;margin:0 -4.5vw;padding:0 4.5vw}.tb{flex:none;grid-template-columns:auto;padding:12px 16px;border:1px solid var(--ln);border-radius:99px}.tb i,.tb em,.tb small{display:none}.tb b{font-size:16px}.tb[aria-selected=true]{padding-left:16px;box-shadow:none;background:var(--el);border-color:var(--el)}.stp{grid-template-columns:60px 1fr;gap:14px}.stp small{grid-column:2}.lg{grid-template-columns:1fr;gap:32px}.row{grid-template-columns:1fr 60px}.row em{display:none}.pb em{font-size:10px}}
+nav{transition:transform .45s cubic-bezier(.7,0,.2,1)}
+.mq{overflow:hidden;padding:5vh 0;border-top:1px solid var(--ln);border-bottom:1px solid var(--ln);background:#030816}
+.mt{display:flex;gap:4vw;white-space:nowrap;width:max-content;font:700 clamp(40px,7vw,104px)/1 Archivo,sans-serif;letter-spacing:-.02em;color:transparent;-webkit-text-stroke:1px rgba(110,160,255,.45);will-change:transform}
+.mt span::after{content:"/";margin-left:4vw;color:var(--el2);-webkit-text-stroke:0;opacity:.6}
+.mt span:nth-child(5n+3){color:var(--el);-webkit-text-stroke:0}
+@media (min-width:901px){#automacoes{min-height:100vh;display:flex;align-items:center}#automacoes .demo{width:100%}}
+@media (prefers-reduced-motion:reduce){.mt{transform:none!important}}
+#gl{position:fixed;inset:0;width:100vw;height:100vh;z-index:1;pointer-events:none}
+.s>*,.fin>*,.ft>*,.hero .eyebrow,.hero .sub,.hero .cta,.hero .chips{position:relative;z-index:2}
+.cards{z-index:2}
+.top{display:block;min-height:66vh}
+#stage{position:absolute;right:0;top:0;width:46%;height:100%;min-height:0;z-index:2}
+.hero h1{font-size:clamp(52px,13.2vw,210px);line-height:.88;letter-spacing:-.045em;margin:0 0 3vh}
+.hero h1 .g{font-size:.4em;line-height:1.1;letter-spacing:-.02em;margin-top:.3em}
+.hw{position:relative;margin:2vh 0 3vh}.hw h1{margin:0}
+.hw h1.f{position:absolute;inset:0;z-index:2;pointer-events:none}
+.hw h1.f .wi{color:transparent;-webkit-text-stroke:1.5px rgba(255,255,255,.9)}
+.hw h1.f .g .wi{background:none;-webkit-text-stroke:1.5px rgba(74,163,255,.95)}
+#automacoes{background:#071433;z-index:2}
+#fluxo{background:#02060f}
+#como{background:#1f6bff;--mut:#dbe7ff;--ln:rgba(255,255,255,.38);--el2:#fff;--el:#fff}
+#status{background:#eef3ff;color:#06112e;--mut:#4a5a80;--ln:rgba(6,17,46,.18)}
+#status .lg li{border-bottom-color:rgba(6,17,46,.1)}
+@media (max-width:900px){#stage{display:none}.hero h1{font-size:17vw}}
+#intro{position:fixed;inset:0;z-index:100;background:#02060f;display:grid;place-items:center;animation:io .5s 5s forwards}
+@keyframes io{to{opacity:0;visibility:hidden}}
+.ia{display:flex;flex-direction:column;align-items:center;gap:20px}
+.ig{position:relative;width:64px;height:73px}.ig .A{position:absolute;inset:0;width:100%;height:100%;filter:none}
+.ig .gh{background:rgba(74,163,255,.2)}
+.ig .fill{background:linear-gradient(180deg,#8cc4ff,#1f6bff) bottom/100% 0% no-repeat;filter:drop-shadow(0 0 14px #1f6bff)}
+.ia b{font:600 13px Archivo;letter-spacing:.3em;color:var(--el2);min-width:3ch;text-align:center}
+.ia em{font:500 11px Archivo;letter-spacing:.6em;color:var(--mut);font-style:normal;margin-right:-.6em}
+#cur{position:fixed;left:-17px;top:-17px;width:34px;height:34px;border:1px solid rgba(120,180,255,.85);border-radius:50%;pointer-events:none;z-index:90;transition:width .3s,height .3s,margin .3s,background .3s}
+#cur.big{width:64px;height:64px;margin:-15px 0 0 -15px;background:rgba(74,163,255,.14)}
+.hero{--cx:70%;--cy:40%}
+.hero::after{content:"";position:absolute;inset:0;background:radial-gradient(520px circle at var(--cx) var(--cy),rgba(74,163,255,.15),transparent 60%);pointer-events:none}
+.fl::before{content:"";position:absolute;top:-3px;left:0;width:8px;height:8px;border-radius:50%;background:#fff;box-shadow:0 0 14px 4px var(--el2);opacity:0;animation:pu 2.2s linear infinite}
+.fl.done::before{opacity:1}
+@keyframes pu{from{left:0}to{left:calc(100% - 8px)}}
+@keyframes pv{from{top:0}to{top:calc(100% - 8px)}}
+@media (max-width:900px){.fl::before{left:-3px;top:0;animation-name:pv}}
+@media (prefers-reduced-motion:reduce){#intro{display:none}.fl::before{animation:none}}
+body::after{content:"";position:fixed;inset:0;z-index:60;pointer-events:none;opacity:.07;background:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 .6 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>")}
+.hero{background:linear-gradient(rgba(110,160,255,.055) 1px,transparent 1px) 0 0/72px 72px,linear-gradient(90deg,rgba(110,160,255,.055) 1px,transparent 1px) 0 0/72px 72px,#040a1c}
+#fluxo{background:linear-gradient(rgba(110,160,255,.055) 1px,transparent 1px) 0 0/72px 72px,linear-gradient(90deg,rgba(110,160,255,.055) 1px,transparent 1px) 0 0/72px 72px,#02060f}
+.fin{background:#040a1c}
+.hero h1{font-weight:800;font-stretch:68%;text-transform:uppercase;font-size:clamp(64px,17.5vw,280px);line-height:.84;letter-spacing:-.005em}
+.hero h1 .g{font-size:.3em;font-stretch:100%;font-weight:600;text-transform:none;letter-spacing:-.01em;line-height:1.1;margin-top:.35em}
+h1 .g .wi{background:none;-webkit-background-clip:border-box;background-clip:border-box;color:#3d8bff}
+.btn{border-radius:4px;font:500 13px 'IBM Plex Mono',monospace;letter-spacing:.08em;text-transform:uppercase;padding:16px 26px}
+.btn.s{padding:11px 18px;font-size:12px}
+.btn.p{background:#1f6bff;border:1px solid #5a9bff;box-shadow:none}
+.btn:hover,.btn.p:hover{box-shadow:none;background:#2f7bff}.btn:not(.p):hover{background:rgba(255,255,255,.07)}
+.links a{font:500 12px 'IBM Plex Mono',monospace;letter-spacing:.12em;text-transform:uppercase}
+.gc{background:#07122e;border-radius:6px;backdrop-filter:none;box-shadow:none}
+.gc .ic{width:72px;height:72px;border-radius:4px;background:transparent;border:1px solid var(--ln);box-shadow:none;transform:none}
+.go{border-radius:4px}
+.fn{background:#07122e;backdrop-filter:none;border-radius:6px}
+.pn,.bw{border-radius:6px}.sl{border-radius:3px}.msg{border-radius:8px}
+.side{width:auto;transform:none;background:none;padding:0 0 0 14px;right:1.2vw;font:500 11px 'IBM Plex Mono',monospace;letter-spacing:.2em;text-transform:uppercase;writing-mode:vertical-rl;color:var(--mut);border-left:1px solid var(--ln)}
+.ann{position:absolute;font:500 11px 'IBM Plex Mono',monospace;letter-spacing:.16em;text-transform:uppercase;color:#b7c4e2;display:flex;align-items:center;gap:10px;white-space:nowrap}
+.ann i{width:7px;height:7px;border:1px solid var(--el2);display:inline-block}
+.ann::after{content:"";width:clamp(30px,5vw,90px);height:1px;background:var(--ln)}
+.eyebrow,.tb small,.stp small,.pb em,.lg h3,.dm h4,.ia em,.ia b{font-family:'IBM Plex Mono',monospace}
+@media (max-width:900px){.hero h1{font-size:23vw}}
+
+/* AUTOHUB — direção de arte editorial / versão 02 */
+:root{--bg:#f2f0eb;--tx:#11110f;--mut:#686760;--el:#171715;--el2:#77756f;--ln:rgba(20,20,18,.16);color-scheme:light}
+html{background:#f2f0eb}
+body{background:#f2f0eb;color:#11110f;font-family:'Instrument Sans',Arial,sans-serif}
+body::before{background:rgba(242,240,235,.94)}
+nav{padding:22px 5vw;background:rgba(242,240,235,.88);backdrop-filter:blur(18px);border-bottom:1px solid rgba(20,20,18,.09)}
+.logo{font-size:24px;letter-spacing:-.07em;font-weight:700;color:#111}
+.A{background:linear-gradient(135deg,#171715,#77756f);filter:none}
+.links{gap:36px}.links a{color:#55534e;font-size:14px}.links a::after{background:#111;height:1px}
+.btn{border-radius:2px;padding:15px 25px;border:1px solid #171715;background:transparent;color:#171715;box-shadow:none;font-size:14px;letter-spacing:.01em}
+.btn.p{background:#171715;color:#f2f0eb;border-color:#171715;box-shadow:none}
+.btn:hover{transform:translateY(-2px);box-shadow:0 9px 22px rgba(0,0,0,.12)}
+.hero{padding:5vh 5vw 7vh;background:#f2f0eb;min-height:90vh;color:#111;overflow:hidden}
+.top{grid-template-columns:.88fr 1.12fr;min-height:67vh;gap:2vw}
+.eyebrow{font-family:'IBM Plex Mono',monospace;letter-spacing:.16em;font-size:10px;color:#77756f}
+h1{font-size:clamp(48px,7.3vw,112px);line-height:.91;letter-spacing:-.075em;font-weight:800;margin:26px 0 24px;max-width:780px}
+h1 .g .wi{background:none;color:#77756f;-webkit-text-fill-color:#77756f}
+.sub{color:#65635d;font-size:clamp(16px,1.35vw,20px);line-height:1.55;max-width:440px}
+.cta{gap:12px;margin:30px 0 28px}
+.chips{color:#65635d;font-size:12px;gap:0}.chips span{border-color:rgba(0,0,0,.16);padding:0 14px}.chips b{color:#111}
+.chips svg{stroke:#111;width:16px;height:16px}
+#stage{height:min(72vh,700px);min-height:390px;isolation:isolate}
+#stage::before{content:'';position:absolute;inset:8% 4%;background:radial-gradient(ellipse at 50% 55%,rgba(0,0,0,.09),transparent 55%);pointer-events:none}
+.ann{color:#77756f;font:10px 'IBM Plex Mono',monospace;letter-spacing:.08em}.ann i{background:#111}
+.side{display:none}
+.cards{grid-template-columns:repeat(3,1fr);gap:0;border-top:1px solid rgba(0,0,0,.2);border-bottom:1px solid rgba(0,0,0,.2);margin-top:3vh}
+.gc{padding:24px 20px;border:0;border-right:1px solid rgba(0,0,0,.15);border-radius:0;background:transparent;backdrop-filter:none;gap:18px;box-shadow:none!important}
+.gc:last-child{border-right:0}.gc:hover{background:#e9e6df;border-color:rgba(0,0,0,.15);box-shadow:none}
+.gc .ic{width:54px;height:54px;border-radius:50%;background:#171715;box-shadow:none;transform:none}.gc .ic svg{stroke:#f2f0eb}
+.gc h3{font-size:17px;letter-spacing:-.04em}.gc p{color:#77756f;font-size:13px}.go{width:34px;height:34px;border-color:#aaa79f;color:#171715}.gc:hover .go{background:#171715;color:#fff}
+section.s{padding:12vh 5vw;background:#f2f0eb;color:#111}
+section.s:nth-of-type(even){background:#e9e6df}
+h2{font-size:clamp(36px,5vw,72px);letter-spacing:-.065em;line-height:.98;font-weight:750;max-width:850px}
+.lead{color:#6b6962;font-size:16px;max-width:560px;line-height:1.65}
+.card{background:transparent;border:1px solid rgba(0,0,0,.16);border-radius:2px;box-shadow:none}
+.card h3,.card h4{color:#111}.card p,.card li{color:#69675f}
+.tag{border-radius:2px;color:#333;border-color:#aaa79f}
+.gc::before,.card::before{display:none}
+section.s+section.s::before{background:rgba(0,0,0,.15);opacity:1}
+.flow{gap:0;overflow-x:auto;padding:18px 0 28px}.fn{border-radius:2px;background:transparent;border:1px solid rgba(0,0,0,.18);opacity:.55;min-width:190px}.fn.on{background:#171715;color:#f2f0eb;border-color:#171715;box-shadow:none}.fn p{color:inherit;opacity:.65}.fl{background:#aaa79f}
+.stp{border-bottom:1px solid rgba(0,0,0,.16)}.stp p,.stp small{color:#77756f}
+.fin{background:#171715;color:#f2f0eb;padding:12vh 5vw}.fin h2{color:#f2f0eb}.fin .btn.p{background:#f2f0eb;color:#171715;border-color:#f2f0eb}
+footer.ft{background:#e9e6df;color:#66645d;border-color:rgba(0,0,0,.15)}footer a{color:#333}
+.mq{background:#171715;color:#f2f0eb;border:0}.mt{font-family:Archivo,sans-serif;letter-spacing:-.04em}
+.mm{background:rgba(242,240,235,.98)}.mm a{color:#111}
+.bg{border-color:rgba(0,0,0,.3)}.bg i{background:#111}
+#pg{background:#171715}
+#intro{background:#f2f0eb!important;color:#111!important}#intro .A{background:#171715}
+.pb{background:#e4e1da!important;color:#555!important}.pn{background:#f8f7f3!important;border:1px solid rgba(0,0,0,.18)!important;box-shadow:0 28px 70px rgba(0,0,0,.08)!important}
+.tb{border-bottom:1px solid rgba(0,0,0,.13)!important;color:#222!important}.tb[aria-selected=true]{background:#e6e3dc!important}.tb em,.tb small{color:#777!important}
+.dm{color:#222!important}.dm h4{color:#111!important}.msg.b{background:#171715!important;color:#fff!important}.msg.c{background:#e8e5de!important;color:#222!important}
+@media(max-width:900px){.hero{padding:3vh 6vw 6vh;min-height:unset}.top{grid-template-columns:1fr;gap:0}#stage{order:-1;height:42vh;min-height:260px;max-height:380px;margin:0 -3vw}.cards{grid-template-columns:1fr}.gc{border-right:0;border-bottom:1px solid rgba(0,0,0,.15);padding:17px 5px}.gc:last-child{border-bottom:0}.chips span{padding:0 9px;font-size:10px}.chips svg{display:none}h1{font-size:clamp(48px,13vw,76px);margin:20px 0}.sub{font-size:16px}.cta .btn{flex:1;padding:14px 12px;font-size:12px}.links{display:none}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
+
+
+/* Catálogo e páginas individuais dos produtos */
+.product-links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border-top:1px solid rgba(0,0,0,.2)}
+.product-links a{position:relative;display:flex;flex-direction:column;gap:12px;min-height:190px;padding:27px 30px;border-bottom:1px solid rgba(0,0,0,.2);border-right:1px solid rgba(0,0,0,.13);transition:background .25s}
+.product-links a:hover{background:#e7e4dd}.product-links a span,.product-links a small{font:10px 'IBM Plex Mono',monospace;letter-spacing:.12em;color:#77756f;text-transform:uppercase}
+.product-links a b{font:700 clamp(26px,3vw,42px) Archivo,sans-serif;letter-spacing:-.06em}.product-links a small{text-transform:none;letter-spacing:0;font:14px 'Instrument Sans',sans-serif}
+.product-links a i{position:absolute;right:26px;bottom:24px;font-style:normal;font-size:24px}
+.product-view{min-height:75vh;background:#f2f0eb;color:#11110f}
+.product-view[hidden]{display:none}.product-shell{max-width:1440px;margin:auto;padding:38px 5vw 100px}
+.product-back{display:inline-flex;align-items:center;gap:10px;color:#6b6962;font:11px 'IBM Plex Mono',monospace;text-transform:uppercase;letter-spacing:.1em;margin-bottom:60px}
+.product-hero{display:grid;grid-template-columns:1.05fr .95fr;gap:6vw;align-items:center;padding:4vh 0 9vh;border-bottom:1px solid rgba(0,0,0,.18)}
+.product-kicker{font:11px 'IBM Plex Mono',monospace;letter-spacing:.16em;color:#77756f;text-transform:uppercase}
+.product-hero h1{font:800 clamp(54px,9vw,132px)/.88 Archivo,sans-serif;letter-spacing:-.075em;margin:24px 0;max-width:800px}
+.product-hero .product-desc{font-size:clamp(17px,1.6vw,22px);line-height:1.55;color:#65635d;max-width:570px}
+.product-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}.product-art{min-height:360px;display:grid;place-items:center;position:relative;overflow:hidden;background:#e8e5de}
+.product-art::before{content:"";position:absolute;width:70%;aspect-ratio:1;border:1px solid rgba(0,0,0,.18);border-radius:50%;box-shadow:0 0 0 38px rgba(0,0,0,.025),0 0 0 78px rgba(0,0,0,.02)}
+.product-art strong{position:relative;font:800 clamp(90px,17vw,230px)/1 Archivo,sans-serif;letter-spacing:-.12em;color:#171715;text-shadow:12px 18px 0 rgba(0,0,0,.08)}
+.product-art em{position:absolute;bottom:22px;left:24px;font:10px 'IBM Plex Mono',monospace;letter-spacing:.14em;color:#77756f;font-style:normal}
+.product-section{padding:8vh 0;border-bottom:1px solid rgba(0,0,0,.16)}.product-section h2{font-size:clamp(34px,5vw,68px);max-width:800px}
+.product-columns{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-top:34px;border-top:1px solid rgba(0,0,0,.18)}
+.product-feature{padding:24px 24px 24px 0;border-right:1px solid rgba(0,0,0,.14)}.product-feature+.product-feature{padding-left:24px}.product-feature:last-child{border:0}
+.product-feature b{display:block;font:600 20px Archivo,sans-serif;margin-bottom:10px}.product-feature p{color:#6b6962;line-height:1.6;font-size:14px}
+.product-note{margin-top:30px;padding:18px 20px;border-left:2px solid #171715;background:#e9e6df;color:#66645d;font-size:13px;line-height:1.6}
+.product-bottom{display:flex;justify-content:space-between;align-items:center;gap:24px;padding:7vh 0 0}.product-bottom h2{max-width:700px}
+.product-view .btn{border-radius:2px;padding:15px 25px;border:1px solid #171715;background:transparent;color:#171715}.product-view .btn.p{background:#171715;color:#f2f0eb}
+body.product-mode>header,body.product-mode>.mq,body.product-mode>section,body.product-mode>footer{display:none!important}
+body.product-mode #product-view{display:block}
+@media(max-width:800px){.product-links{grid-template-columns:1fr}.product-links a{min-height:150px;border-right:0;padding:22px 8px}.product-hero{grid-template-columns:1fr;gap:28px;padding:2vh 0 6vh}.product-back{margin-bottom:36px}.product-art{min-height:250px}.product-columns{grid-template-columns:1fr}.product-feature,.product-feature+.product-feature{padding:20px 0;border-right:0;border-bottom:1px solid rgba(0,0,0,.14)}.product-bottom{align-items:flex-start;flex-direction:column}.product-shell{padding:28px 6vw 70px}}
+
+</style>
+</head>
+<body>
+<div id="intro" aria-hidden="true"><div class="ia"><div class="ig"><span class="A gh"></span><span class="A fill"></span></div><b id="ic">0</b><em>AUTOHUB</em></div></div>
+<nav aria-label="Principal">
+<a class="logo" href="#inicio"><span class="A"></span>AutoHub</a>
+<div class="links"><a class="on" href="#inicio">Início</a><a href="#automacoes">Automações</a><a href="#como">Como funciona</a><a href="#status">Sobre nós</a></div>
+<div class="r"><a class="btn s" href="#status">Entrar</a><a class="btn p s" href="#automacoes">Explorar automações</a><button class="bg" aria-label="Abrir menu" aria-expanded="false" aria-controls="mm"><i></i><i></i></button></div>
+<div class="mm" id="mm"><a href="#inicio">Início</a><a href="#automacoes">Automações</a><a href="#como">Como funciona</a><a href="#status">Sobre nós</a><a href="#status">Entrar</a></div><div id="pg"></div>
+</nav>
+<header class="hero" id="inicio">
+<div class="side" aria-hidden="true">Protótipo v0.1 · 5 automações em desenvolvimento</div>
+<div class="top">
+<div>
+<div class="eyebrow">Tecnologia que trabalha por você</div>
+<h1 class="in">Automatize<br>processos.<span class="g">Impulsione resultados.</span></h1>
+<p class="sub in">Agenda, atendimento, captação e relacionamento com clientes rodando por conta própria, em um só lugar.</p>
+<div class="cta in"><a class="btn p" href="#automacoes">Explorar automações →</a><a class="btn" href="#como">Conhecer a AutoHub</a></div>
+<div class="chips in"><span><svg class="ci" viewBox="0 0 24 24"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg>Agenda sem planilha</span><span><svg class="ci" viewBox="0 0 24 24"><path d="M4 20V13M10 20V6M16 20v-9M22 20H2"/></svg>Atendimento sem fila</span><span><svg class="ci" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.8-4 11.2-4 12 0M16 4.5a3.5 3.5 0 0 1 0 7M18 14c2 .6 3.3 2.4 3.5 5"/></svg>Clientes em um só lugar</span></div>
+</div>
+<div id="stage" aria-hidden="true"><div class="ann" style="left:2%;top:16%"><i></i>01 · Agenda</div><div class="ann" style="left:66%;top:8%"><i></i>02 · WhatsApp</div><div class="ann" style="left:74%;top:72%"><i></i>03 · Leads</div><div class="ann" style="left:0%;top:70%"><i></i>04 · CRM</div></div>
+</div>
+<div class="cards">
+<a class="gc rv" href="#produto-autoagenda" data-t="agenda"><div class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M8 3v4M16 3v4M3 10h18"/><circle cx="16" cy="16" r="3"/></svg></div><div><h3>AutoAgenda</h3><p>Agendamentos inteligentes.</p></div><span class="go">→</span></a>
+<a class="gc rv" href="#produto-autoleads" data-t="leads"><div class="ic"><svg viewBox="0 0 24 24"><path d="M3 4h18l-7 8v7l-4 2v-9z"/></svg></div><div><h3>AutoLeads</h3><p>Captação de clientes.</p></div><span class="go">→</span></a>
+<a class="gc rv" href="#produto-autocrm" data-t="crm"><div class="ic"><svg viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="3"/><circle cx="12" cy="10" r="3"/><path d="M7 18c1-3 9-3 10 0"/></svg></div><div><h3>AutoCRM</h3><p>Gestão de relacionamentos.</p></div><span class="go">→</span></a>
+</div>
+</header>
+<div class="mq" aria-hidden="true"><div class="mt"><span>AutoAgenda</span><span>AutoWhats</span><span>AutoLeads</span><span>AutoSite</span><span>AutoCRM</span><span>AutoAgenda</span><span>AutoWhats</span><span>AutoLeads</span><span>AutoSite</span><span>AutoCRM</span></div></div>
+<section class="s" id="automacoes"><div class="demo"><div class="dl"><div class="eyebrow">Demonstrações</div><h2 class="rv" style="margin-top:16px">Cinco automações. Veja cada uma trabalhando.</h2><p class="lead rv" style="margin-bottom:32px">Telas ilustrativas do que cada produto vai fazer. Os produtos ainda estão em desenvolvimento.</p><div class="tabs" role="tablist" aria-label="Automações"><button class="tb" role="tab" data-t="agenda" aria-selected="true"><i>01</i><span><b>AutoAgenda</b><em>Agendamentos com confirmação e lembretes</em></span><small>Em desenvolvimento</small></button><button class="tb" role="tab" data-t="whats" aria-selected="false"><i>02</i><span><b>AutoWhats</b><em>Atendimento e fluxos pelo WhatsApp</em></span><small>Depende de integração</small></button><button class="tb" role="tab" data-t="leads" aria-selected="false"><i>03</i><span><b>AutoLeads</b><em>Captação e organização de contatos</em></span><small>Em desenvolvimento</small></button><button class="tb" role="tab" data-t="site" aria-selected="false"><i>04</i><span><b>AutoSite</b><em>Sites profissionais sob medida</em></span><small>Em desenvolvimento</small></button><button class="tb" role="tab" data-t="crm" aria-selected="false"><i>05</i><span><b>AutoCRM</b><em>Gestão de relacionamento com clientes</em></span><small>Em desenvolvimento</small></button></div></div><div class="pn"><div class="pb"><span></span><span></span><span></span><em>Demonstração ilustrativa · não é a ferramenta em operação</em></div><div class="dm on" id="d-agenda" role="tabpanel"><h4>Semana · horários</h4><div class="ag st"><b>Seg</b><b>Ter</b><b>Qua</b><b>Qui</b><b>Sex</b><span class="sl ">09:00</span><span class="sl bk">09:00</span><span class="sl pk">09:00</span><span class="sl ">09:00</span><span class="sl bk">09:00</span><span class="sl ">14:00</span><span class="sl ">14:00</span><span class="sl ">14:00</span><span class="sl bk">14:00</span><span class="sl ">14:00</span></div><div class="ok st">Horário reservado. Confirmação e lembrete enviados ao cliente.</div></div><div class="dm" id="d-whats" role="tabpanel"><h4>Exemplo de conversa</h4><div class="msg c st">Olá, vocês têm horário esta semana?</div><div class="msg b st">Temos. Quer ver os horários disponíveis?</div><div class="msg c st">Quero, de manhã.</div><div class="msg b st">Terça às 09:00 ou quarta às 09:00. Qual prefere?</div></div><div class="dm" id="d-leads" role="tabpanel"><h4>Entrada de contatos · exemplo</h4><div class="row st"><span>Contato 01<small>Formulário do site</small></span><span class="sc"><u style="width:35%"></u></span><em>Novo</em></div><div class="row st"><span>Contato 02<small>Mensagem recebida</small></span><span class="sc"><u style="width:62%"></u></span><em>Em conversa</em></div><div class="row st"><span>Contato 03<small>Indicação</small></span><span class="sc"><u style="width:88%"></u></span><em>Qualificado</em></div><div class="row st"><span>Contato 04<small>Formulário do site</small></span><span class="sc"><u style="width:20%"></u></span><em>Novo</em></div></div><div class="dm" id="d-site" role="tabpanel"><h4>Estrutura de um site</h4><div class="bw"><div class="bu"><span></span><span></span><span></span><em>exemplo.com.br</em></div><div class="bh st"></div><div class="b3 st"><i></i><i></i><i></i></div><div class="bb st">Botão de contato</div></div></div><div class="dm" id="d-crm" role="tabpanel"><h4>Funil de clientes · exemplo</h4><div class="kb"><div class="kc st"><h5>Novo</h5><div class="ct mv">Contato 01</div><div class="ct">Contato 02</div></div><div class="kc st"><h5>Em conversa</h5><div class="ct">Contato 03</div></div><div class="kc st"><h5>Fechado</h5></div></div></div></div></div></section>
+<section class="s catalog-extra" id="catalogo-produtos">
+  <div class="eyebrow">Explore o catálogo</div>
+  <h2 class="rv" style="margin-top:16px">Soluções pensadas para cada etapa do seu negócio.</h2>
+  <p class="lead rv">Entre em cada produto para conhecer a proposta, os recursos planejados e como ele pode se encaixar na sua operação.</p>
+  <div class="product-links">
+    <a href="#produto-autoagenda"><span>01 / AGENDA</span><b>AutoAgenda</b><small>Agendamentos e organização de horários</small><i>↗</i></a>
+    <a href="#produto-autowhats"><span>02 / ATENDIMENTO</span><b>AutoWhats</b><small>Conversas e fluxos pelo WhatsApp</small><i>↗</i></a>
+    <a href="#produto-autoleads"><span>03 / AQUISIÇÃO</span><b>AutoLeads</b><small>Captação e acompanhamento de contatos</small><i>↗</i></a>
+    <a href="#produto-autosite"><span>04 / PRESENÇA DIGITAL</span><b>AutoSite</b><small>Sites profissionais para negócios</small><i>↗</i></a>
+    <a href="#produto-autocrm"><span>05 / RELACIONAMENTO</span><b>AutoCRM</b><small>Organização do relacionamento com clientes</small><i>↗</i></a>
+  </div>
+</section>
+<section class="s" id="fluxo"><h2 class="rv">Do primeiro contato ao registro</h2><p class="lead rv">Veja como as automações se conectam. Cada etapa é um produto do catálogo.</p>
+<div class="flow"><div class="fn on"><b>1</b><h3>AutoLeads</h3><p>Capta o cliente</p></div><i class="fl"></i><div class="fn"><b>2</b><h3>AutoWhats</h3><p>Responde na hora</p></div><i class="fl"></i><div class="fn"><b>3</b><h3>AutoAgenda</h3><p>Marca o horário</p></div><i class="fl"></i><div class="fn"><b>4</b><h3>AutoCRM</h3><p>Registra e acompanha</p></div></div></section>
+<section class="s" id="como"><h2 class="rv" style="margin-bottom:40px">Da escolha à entrega</h2><div class="stp rv"><i>01</i><div><h3>Escolha a automação</h3><p>Cada produto terá página própria com escopo e requisitos.</p></div><small>Em desenvolvimento</small></div><div class="stp rv"><i>02</i><div><h3>Crie sua conta e faça o pedido</h3><p>Cadastro, login e área do cliente.</p></div><small>Em desenvolvimento</small></div><div class="stp rv"><i>03</i><div><h3>Pagamento</h3><p>Será ligado a um provedor de pagamentos.</p></div><small>Depende de integração</small></div><div class="stp rv"><i>04</i><div><h3>Receba na área do cliente</h3><p>Entrega digital do produto contratado.</p></div><small>Em desenvolvimento</small></div><div style="border-top:1px solid var(--ln)"></div></section>
+<section class="s" id="status"><h2 class="rv">Status real do projeto</h2><p class="lead rv">Sem funcionalidades falsas: o que existe e o que falta.</p><div class="lg"><div class="rv"><h3 style="--c:#4ade80">Funcional</h3><ul><li>Home responsiva</li><li>Animações de scroll</li><li>Esfera 3D com alternativa leve</li><li>Demonstrações ilustrativas</li></ul></div><div class="rv"><h3 style="--c:#fbbf24">Depende de integração</h3><ul><li>Pagamentos</li><li>WhatsApp Business API</li><li>E-mail e entrega digital</li></ul></div><div class="rv"><h3 style="--c:#94a3b8">A desenvolver</h3><ul><li>Login e cadastro</li><li>Catálogo e página de produto</li><li>Área do cliente, admin e superadmin</li><li>Pedidos e assinaturas</li></ul></div></div></section>
+<section class="fin" id="fin"><h2 class="rv">Comece por uma automação.</h2><a class="btn p" href="#automacoes">Ver as demonstrações →</a></section>
+<footer class="ft"><div><div class="logo" style="font-size:20px"><span class="A" style="width:22px;height:25px"></span>AutoHub</div><p style="margin-top:8px">Automação que impulsiona negócios.</p></div><div style="display:flex;gap:28px;align-items:center;flex-wrap:wrap"><a href="#inicio">Início</a><a href="#automacoes">Automações</a><a href="#como">Como funciona</a><a href="#status">Status</a></div></footer>
+<main id="product-view" class="product-view" aria-live="polite" hidden></main>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+(function(){
+var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+var low=(navigator.hardwareConcurrency||4)<=2||(navigator.deviceMemory||4)<=2;
+var stage=document.getElementById('stage');
+var bg=document.querySelector('.bg'),mm=document.getElementById('mm'),pg=document.getElementById('pg');
+function tm(o){mm.classList.toggle('open',o);bg.setAttribute('aria-expanded',o);bg.setAttribute('aria-label',o?'Fechar menu':'Abrir menu')}
+bg.onclick=function(){tm(!mm.classList.contains('open'))};
+mm.querySelectorAll('a').forEach(function(a){a.onclick=function(){tm(false)}});
+addEventListener('keydown',function(e){if(e.key==='Escape')tm(false)});
+addEventListener('scroll',function(){pg.style.transform='scaleX('+scrollY/Math.max(1,document.documentElement.scrollHeight-innerHeight)+')'},{passive:true});
+if(!reduce&&matchMedia('(hover:hover)').matches)document.querySelectorAll('.btn').forEach(function(b){b.addEventListener('mousemove',function(e){var r=b.getBoundingClientRect();b.style.transform='translate('+(e.clientX-r.left-r.width/2)*.18+'px,'+(e.clientY-r.top-r.height/2)*.28+'px)'});b.addEventListener('mouseleave',function(){b.style.transform=''})});
+if(window.gsap&&!reduce){
+gsap.registerPlugin(ScrollTrigger);
+var il=document.getElementById('intro'),ic=document.getElementById('ic'),cnt={v:0};
+document.body.style.overflow='hidden';
+gsap.timeline({onComplete:function(){il.style.display='none';document.body.style.overflow=''}})
+.to('#intro .fill',{backgroundSize:'100% 100%',duration:1.3,ease:'power2.inOut'},0)
+.to(cnt,{v:100,duration:1.3,ease:'power2.inOut',onUpdate:function(){ic.textContent=Math.round(cnt.v)}},0)
+.to('#intro .ia',{opacity:0,y:-20,duration:.4},1.5)
+.to(il,{yPercent:-100,duration:.9,ease:'power4.inOut'},1.7);
+(function sp(n){[].slice.call(n.childNodes).forEach(function(c){if(c.nodeType==3){var f=document.createDocumentFragment();c.textContent.split(/(\s+)/).forEach(function(p){if(!p.trim()){f.appendChild(document.createTextNode(p));return}var o=document.createElement('span');o.className='wo';var i=document.createElement('span');i.className='wi';i.textContent=p;o.appendChild(i);f.appendChild(o)});c.replaceWith(f)}else if(c.nodeType==1&&c.tagName!='BR')sp(c)})})(document.querySelector('h1'));
+(function(){var h=document.querySelector('h1'),w=document.createElement('div'),c=h.cloneNode(true);w.className='hw';h.parentNode.insertBefore(w,h);w.appendChild(h);c.classList.add('f');c.setAttribute('aria-hidden','true');w.appendChild(c)})();
+gsap.from('.wi',{yPercent:115,rotate:5,duration:1.1,stagger:.08,delay:2,ease:'power4.out'});
+gsap.from('.in:not(h1)',{opacity:0,y:36,duration:1,stagger:.12,delay:2.5,ease:'power3.out'});
+var fn=gsap.utils.toArray('.fn'),fl=gsap.utils.toArray('.fl');
+ScrollTrigger.create({trigger:'.flow',start:'top 75%',end:'bottom 50%',onUpdate:function(s){var p=s.progress*(fn.length-1);fn.forEach(function(n,i){n.classList.toggle('on',p>=i-.01)});fl.forEach(function(l,i){l.style.setProperty('--p',Math.max(0,Math.min(1,p-i)));l.classList.toggle('done',p-i>=1)})}});
+gsap.from('.ann',{opacity:0,x:-16,duration:.9,stagger:.15,delay:2.6,ease:'power3.out'});
+
+var split=function(n){[].slice.call(n.childNodes).forEach(function(c){if(c.nodeType==3){var f=document.createDocumentFragment();c.textContent.split(/(\s+)/).forEach(function(p){if(!p.trim()){f.appendChild(document.createTextNode(p));return}var o=document.createElement('span');o.className='wo';var i=document.createElement('span');i.className='wi';i.textContent=p;o.appendChild(i);f.appendChild(o)});c.replaceWith(f)}else if(c.nodeType==1&&c.tagName!='BR')split(c)})};
+gsap.utils.toArray('.s h2,.fin h2').forEach(function(h){h.classList.remove('rv');split(h);gsap.from(h.querySelectorAll('.wi'),{yPercent:115,rotate:4,duration:1,stagger:.06,ease:'power4.out',scrollTrigger:{trigger:h,start:'top 88%'}})});
+gsap.fromTo('.mt',{x:0},{x:function(){return -document.querySelector('.mt').scrollWidth/2},ease:'none',scrollTrigger:{trigger:'.mq',start:'top bottom',end:'bottom top',scrub:.5}});
+gsap.utils.toArray('.stp').forEach(function(r){gsap.fromTo(r.querySelector('i'),{color:'rgba(255,255,255,0)'},{color:'rgba(255,255,255,1)',ease:'none',scrollTrigger:{trigger:r,start:'top 80%',end:'top 35%',scrub:true}});gsap.from(r.querySelector('h3'),{x:60,ease:'none',scrollTrigger:{trigger:r,start:'top 85%',end:'top 50%',scrub:true}})});
+gsap.from('.lg li',{x:-24,opacity:0,stagger:.07,duration:.7,ease:'power2.out',scrollTrigger:{trigger:'.lg',start:'top 80%'}});
+if(matchMedia('(min-width:901px)').matches){var last=-1,keys=['agenda','whats','leads','site','crm'];ScrollTrigger.create({trigger:'#automacoes',start:'top top',end:'+=260%',pin:true,refreshPriority:1,onUpdate:function(t){var i=Math.min(4,Math.floor(t.progress*5));if(i!==last){last=i;pick(keys[i])}}})}
+[['#como','circle(0% at 85% 0%)','circle(150% at 85% 0%)'],['#status','circle(0% at 10% 0%)','circle(150% at 10% 0%)']].forEach(function(w){gsap.fromTo(w[0],{clipPath:w[1]},{clipPath:w[2],ease:'none',scrollTrigger:{trigger:w[0],start:'top 95%',end:'top 35%',scrub:true},onUpdate:function(){if(this.progress()>=1)document.querySelector(w[0]).style.clipPath='none'}})});
+addEventListener('load',function(){ScrollTrigger.refresh()});
+gsap.utils.toArray('.rv').forEach(function(el,i){gsap.to(el,{opacity:1,y:0,duration:.9,ease:'power3.out',delay:(i%3)*.08,scrollTrigger:{trigger:el,start:'top 90%'}})});
+gsap.to('#stage',{yPercent:-14,scale:1.1,ease:'none',scrollTrigger:{trigger:'.hero',start:'top top',end:'bottom top',scrub:true}});
+gsap.utils.toArray('.tile').forEach(function(t,i){gsap.to(t,{yPercent:(i%2?-1:1)*35,ease:'none',scrollTrigger:{trigger:'.hero',start:'top top',end:'bottom top',scrub:true}})});
+}else{document.querySelectorAll('.rv').forEach(function(e){e.style.opacity=1;e.style.transform='none'})}
+if(!reduce&&!low&&matchMedia('(hover:hover)').matches){
+document.querySelectorAll('.gc,.card').forEach(function(c){
+c.addEventListener('mousemove',function(e){var r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;c.style.setProperty('--mx',(x+.5)*100+'%');c.style.setProperty('--my',(y+.5)*100+'%');c.style.transform='perspective(800px) rotateY('+x*9+'deg) rotateX('+-y*9+'deg)'});
+c.addEventListener('mouseleave',function(){c.style.transform=''})})}
+var nv=document.querySelector('nav'),ly=0,lk=[].slice.call(document.querySelectorAll('.links a'));
+addEventListener('scroll',function(){var y=scrollY;nv.style.transform=(y>ly&&y>240&&!mm.classList.contains('open'))?'translateY(-110%)':'';ly=y},{passive:true});
+var io=new IntersectionObserver(function(en){en.forEach(function(e){if(e.isIntersecting)lk.forEach(function(a){a.classList.toggle('on',a.getAttribute('href')==='#'+e.target.id)})})},{rootMargin:'-45% 0px -50% 0px'});
+['inicio','automacoes','como','status'].forEach(function(id){io.observe(document.getElementById(id))});
+if(window.gsap&&!reduce&&matchMedia('(hover:hover)').matches){var tl=[].slice.call(document.querySelectorAll('.tile'));addEventListener('pointermove',function(e){var x=e.clientX/innerWidth-.5;tl.forEach(function(t,i){gsap.to(t,{x:x*(18+i*10),duration:.9,ease:'power2.out',overwrite:'auto'})})})}
+var vel=0,ly2=scrollY;
+if(window.gsap&&!reduce)gsap.ticker.add(function(){var d=scrollY-ly2;ly2=scrollY;vel+=(d-vel)*.12;gsap.set('.mt',{skewX:Math.max(-10,Math.min(10,-vel*.45))})});
+if(window.gsap&&!reduce&&matchMedia('(hover:hover)').matches){
+var cr=document.createElement('div');cr.id='cur';document.body.appendChild(cr);
+var qx=gsap.quickTo(cr,'x',{duration:.35,ease:'power3'}),qy=gsap.quickTo(cr,'y',{duration:.35,ease:'power3'}),hro=document.querySelector('.hero');
+addEventListener('pointermove',function(e){qx(e.clientX);qy(e.clientY);hro.style.setProperty('--cx',e.clientX+'px');hro.style.setProperty('--cy',(e.clientY+scrollY-hro.offsetTop)+'px')});
+document.addEventListener('pointerover',function(e){cr.classList.toggle('big',!!e.target.closest('a,button,.tb'))})}
+var tabs=[].slice.call(document.querySelectorAll('.tb')),dms=[].slice.call(document.querySelectorAll('.dm')),started=false,dc,lp;
+function play(d){var st=d.querySelectorAll('.st'),pk=d.querySelectorAll('.pk');
+if(dc)dc.kill();pk.forEach(function(e){e.classList.remove('bk')});
+if(!window.gsap||reduce){pk.forEach(function(e){e.classList.add('bk')});return}
+gsap.killTweensOf(st);gsap.fromTo(st,{opacity:0,y:14},{opacity:1,y:0,duration:.5,stagger:.45,ease:'power2.out'});
+var end=st.length*.45+.3;if(lp)lp.kill();lp=gsap.delayedCall(end+3.2,function(){if(d.classList.contains('on'))play(d)});
+dc=gsap.delayedCall(end,function(){pk.forEach(function(e){e.classList.add('bk')})});
+var m=d.querySelector('.mv');if(m){gsap.set(m,{x:0});gsap.to(m,{x:d.querySelector('.kc').offsetWidth+10,delay:end+.3,duration:.9,ease:'power3.inOut'})}}
+function pick(k){started=true;tabs.forEach(function(t){t.setAttribute('aria-selected',t.dataset.t===k)});dms.forEach(function(d){var on=d.id==='d-'+k;d.classList.toggle('on',on);if(on)play(d)})}
+tabs.forEach(function(t){t.onclick=function(){pick(t.dataset.t)};t.onkeydown=function(e){var i=tabs.indexOf(t),n=e.key==='ArrowDown'||e.key==='ArrowRight'?i+1:e.key==='ArrowUp'||e.key==='ArrowLeft'?i-1:null;if(n!==null){e.preventDefault();var x=tabs[(n+tabs.length)%tabs.length];x.focus();pick(x.dataset.t)}}});
+document.querySelectorAll('.gc[data-t]').forEach(function(a){a.addEventListener('click',function(){pick(a.dataset.t)})});
+new IntersectionObserver(function(en,o){if(en[0].isIntersecting){o.disconnect();if(!started)pick('agenda')}},{threshold:.35}).observe(document.querySelector('.pn'));
+try{
+if(low||reduce||!window.THREE)throw 0;
+var cv=document.createElement('canvas');cv.id='gl';document.body.insertBefore(cv,document.body.firstChild);
+var r=new THREE.WebGLRenderer({canvas:cv,antialias:true,alpha:true});r.toneMapping=THREE.ACESFilmicToneMapping;r.toneMappingExposure=1.1;r.outputEncoding=THREE.sRGBEncoding;
+r.setPixelRatio(Math.min(devicePixelRatio,1.5));
+var s=new THREE.Scene(),cam=new THREE.PerspectiveCamera(38,1,.1,60);cam.position.set(0,0,10);
+var ec=document.createElement('canvas');ec.width=512;ec.height=256;var ex=ec.getContext('2d'),eg=ex.createLinearGradient(0,0,0,256);eg.addColorStop(0,'#1b3a8a');eg.addColorStop(.5,'#050d24');eg.addColorStop(1,'#02060f');ex.fillStyle=eg;ex.fillRect(0,0,512,256);
+ex.fillStyle='#dbe9ff';ex.fillRect(60,50,120,22);ex.fillRect(300,30,160,14);ex.fillStyle='#4a9bff';ex.fillRect(200,110,90,50);ex.fillRect(420,120,50,70);ex.fillStyle='#fff';ex.fillRect(10,90,30,70);
+var et=new THREE.CanvasTexture(ec);et.mapping=THREE.EquirectangularReflectionMapping;et.encoding=THREE.sRGBEncoding;
+var pm=new THREE.PMREMGenerator(r),env=pm.fromEquirectangular(et).texture;pm.dispose();
+s.add(new THREE.AmbientLight(0xffffff,1.05));
+var l1=new THREE.PointLight(0xffffff,5,30);l1.position.set(4,4,6);s.add(l1);
+var l2=new THREE.PointLight(0xb9b7b0,3.2,30);l2.position.set(-5,-2,5);s.add(l2);
+function glow(sz,inner){var c=document.createElement('canvas');c.width=c.height=256;var x=c.getContext('2d'),g=x.createRadialGradient(128,128,0,128,128,128);g.addColorStop(0,inner);g.addColorStop(1,'rgba(31,107,255,0)');x.fillStyle=g;x.fillRect(0,0,256,256);var sp=new THREE.Sprite(new THREE.SpriteMaterial({map:new THREE.CanvasTexture(c),blending:THREE.AdditiveBlending,transparent:true,depthWrite:false}));sp.scale.set(sz,sz,1);return sp}
+var sh=new THREE.Shape();[[-1.2,-1.3],[-.62,-1.3],[-.45,-.78],[.45,-.78],[.62,-1.3],[1.2,-1.3],[.3,1.3],[-.3,1.3]].forEach(function(p,i){i?sh.lineTo(p[0],p[1]):sh.moveTo(p[0],p[1])});
+var ho=new THREE.Path();[[-.28,-.12],[.28,-.12],[0,.55]].forEach(function(p,i){i?ho.lineTo(p[0],p[1]):ho.moveTo(p[0],p[1])});sh.holes.push(ho);
+var geo=new THREE.ExtrudeGeometry(sh,{depth:.5,bevelEnabled:true,bevelThickness:.09,bevelSize:.07,bevelSegments:2});geo.center();
+var mat=new THREE.MeshStandardMaterial({color:0x242321,metalness:1,roughness:.24,envMap:env,envMapIntensity:1.8,flatShading:true,emissive:0x111110,emissiveIntensity:.08});
+var A=new THREE.Mesh(geo,mat);
+A.add(new THREE.LineSegments(new THREE.EdgesGeometry(geo,35),new THREE.LineBasicMaterial({color:0xd8d5ce,transparent:true,opacity:.42})));
+var obj=new THREE.Group();obj.add(A);var gl2=glow(7,'rgba(0,0,0,.12)');gl2.position.z=-1.2;obj.add(gl2);s.add(obj);
+var sm=new THREE.MeshStandardMaterial({color:0x77746e,metalness:1,roughness:.2,envMap:env,envMapIntensity:1.6});
+var sats=[new THREE.ConeGeometry(1,1.6,5),new THREE.SphereGeometry(1,20,14),new THREE.BoxGeometry(1.6,1.2,.25),new THREE.TorusGeometry(.8,.28,10,24)].map(function(g){var q=new THREE.Mesh(g,sm);s.add(q);return q});
+var S=[{x:2.2,y:-.2,sc:1.5,rx:.2,ry:-.5,sp:.35,c:0},{x:-5,y:-3,sc:.3,rx:.4,ry:.8,sp:0,c:0},{x:3.9,y:1.7,sc:.9,rx:.1,ry:6.3,sp:1,c:0},{x:3.9,y:-.2,sc:1.4,rx:-.2,ry:11.3,sp:.3,c:2},{x:4.9,y:2.2,sc:.5,rx:.2,ry:13.8,sp:0,c:2},{x:3.4,y:.3,sc:1.9,rx:.15,ry:17.6,sp:.6,c:0}];
+var ids=['#inicio','#automacoes','#fluxo','#como','#status','#fin'],P=Object.assign({},S[0]);
+if(window.gsap&&window.ScrollTrigger){for(var i=1;i<S.length;i++)(function(i){gsap.fromTo(P,Object.assign({},S[i-1]),Object.assign({},S[i],{ease:'none',immediateRender:false,scrollTrigger:{trigger:ids[i],start:'top 95%',end:'top 25%',scrub:.8}}))})(i)}
+var cB=new THREE.Color(0x343330),cN=new THREE.Color(0x090909),tmp=new THREE.Color(),k=1;
+function size(){var w=innerWidth,h=innerHeight;r.setSize(w,h,false);cam.aspect=w/h;cam.updateProjectionMatrix();k=Math.min(1,cam.aspect/1.5)}
+size();addEventListener('resize',size);
+var mx=0,my=0;addEventListener('pointermove',function(e){mx=e.clientX/innerWidth-.5;my=e.clientY/innerHeight-.5});
+var t=0;
+(function loop(){requestAnimationFrame(loop);t+=.008+Math.min(Math.abs(vel),70)*.0011;
+var sc=P.sc*(.55+.45*k);
+obj.position.set(P.x*k+mx*.35,P.y+Math.sin(t*3)*.07-my*.2,0);
+obj.scale.setScalar(sc);obj.rotation.set(P.rx+my*.15,P.ry+t*.5+mx*.4,0);
+mat.color.copy(tmp.copy(cB).lerp(cN,P.c/2));mat.emissiveIntensity=.25*(1-P.c*.4);
+sats.forEach(function(q,i){var a=t*.9+i*Math.PI/2,R=(2+P.sp*2.2)*sc;q.visible=P.sp>.05;q.position.set(obj.position.x+Math.cos(a)*R,obj.position.y+Math.sin(a*1.2)*R*.45,Math.sin(a)*R*.5);q.scale.setScalar((.1+P.sp*.1)*(.6+k*.4));q.rotation.set(t+i,t*1.3,0)});
+r.render(s,cam)})();
+}catch(e){var f=document.createElement('div');f.style.cssText='position:absolute;inset:12% 18%;border-radius:50%;background:radial-gradient(circle at 35% 30%,#aaa79f,#242321 45%,#080808 80%);box-shadow:0 0 70px rgba(0,0,0,.18)';stage.insertBefore(f,stage.firstChild)}
+})();
+</script>
+
+<script>
+(function(){
+const products={
+ autoagenda:{name:'AutoAgenda',number:'01',type:'AGENDA E OPERAÇÃO',symbol:'A',headline:'Sua agenda em ordem. Seu tempo de volta.',desc:'Uma proposta de agendamento digital para negócios que trabalham com horários marcados. Organize disponibilidades, acompanhe reservas e planeje confirmações e lembretes em um fluxo centralizado.',problem:'Reduzir a troca manual de mensagens e a confusão com horários, ajudando a equipe a visualizar a rotina de atendimentos.',features:[['Agenda centralizada','Visualização dos horários e compromissos em um só lugar.'],['Solicitação de horários','Fluxo para o cliente consultar opções e solicitar um horário.'],['Confirmações e lembretes','Estrutura planejada para confirmar reservas e lembrar clientes, mediante integração.']],steps:[['Configure','Defina horários, serviços e regras de atendimento.'],['Receba solicitações','Organize os pedidos de agendamento em uma agenda.'],['Acompanhe','Consulte a programação e o status de cada reserva.']],audience:'Salões, barbearias, clínicas, profissionais autônomos e empresas que atendem com hora marcada.',status:'Conceito e demonstração visual. A agenda conectada, notificações e sincronizações ainda precisam ser desenvolvidas.'},
+ autowhats:{name:'AutoWhats',number:'02',type:'ATENDIMENTO E CONVERSAS',symbol:'W',headline:'Atenda melhor. Sem deixar ninguém esperando.',desc:'Uma proposta de atendimento organizado pelo WhatsApp, com fluxos de conversa, respostas orientadas e encaminhamento de solicitações para a equipe.',problem:'Ajudar empresas a organizar o primeiro atendimento e reduzir a perda de contatos em conversas espalhadas.',features:[['Fluxos de atendimento','Roteiros de conversa para perguntas e solicitações recorrentes.'],['Triagem de contatos','Identificação do assunto para direcionar a conversa.'],['Encaminhamento humano','Possibilidade de transferir casos para uma pessoa da equipe.']],steps:[['Defina o fluxo','Mapeie as perguntas e os caminhos de atendimento.'],['Conecte o canal','Configure a integração oficial compatível com a operação.'],['Acompanhe conversas','Revise solicitações e encaminhamentos.']],audience:'Pequenas empresas, lojas, prestadores de serviço e equipes que recebem muitos contatos pelo WhatsApp.',status:'Demonstração ilustrativa. A conexão com WhatsApp Business Platform/API, templates e automações ainda não está implementada.'},
+ autoleads:{name:'AutoLeads',number:'03',type:'CAPTAÇÃO E OPORTUNIDADES',symbol:'L',headline:'Mais clareza sobre quem quer comprar.',desc:'Uma proposta para reunir contatos interessados, registrar de onde vieram e acompanhar cada oportunidade desde o primeiro contato até o próximo passo comercial.',problem:'Evitar que potenciais clientes se percam entre formulários, mensagens, indicações e anotações separadas.',features:[['Entrada de contatos','Centralização de leads vindos de formulários e canais conectados.'],['Origem e contexto','Registro da origem e das informações fornecidas pelo interessado.'],['Etapas de acompanhamento','Organização dos contatos por estágio de atendimento.']],steps:[['Capture','Receba contatos pelos canais configurados.'],['Organize','Registre origem, interesse e informações importantes.'],['Acompanhe','Defina o próximo passo e atualize a situação da oportunidade.']],audience:'Negócios que investem em divulgação, recebem pedidos de orçamento ou precisam acompanhar interessados.',status:'Demonstração ilustrativa. Formulários conectados, armazenamento e distribuição automática de leads ainda precisam ser desenvolvidos.'},
+ autosite:{name:'AutoSite',number:'04',type:'PRESENÇA DIGITAL',symbol:'S',headline:'Uma presença digital à altura do seu negócio.',desc:'Uma solução de criação de sites profissionais sob medida, pensada para apresentar serviços, fortalecer a marca e facilitar o contato de novos clientes.',problem:'Dar ao negócio um espaço próprio na internet, com informações claras, boa experiência no celular e caminhos simples para o cliente entrar em contato.',features:[['Design sob medida','Estrutura visual alinhada à identidade e ao posicionamento da empresa.'],['Experiência responsiva','Conteúdo adaptado para celular, tablet e computador.'],['Contato e conversão','Chamadas para ação, formulários ou links de contato conforme o projeto.']],steps:[['Entenda o negócio','Reúna informações, serviços, identidade e referências.'],['Desenvolva o site','Construa as páginas e revise a experiência em diferentes telas.'],['Publique','Configure domínio e hospedagem conforme o projeto contratado.']],audience:'Empresas locais, profissionais autônomos, lojas, prestadores de serviços e marcas que precisam de um site próprio.',status:'Serviço planejado com protótipos e projetos demonstrativos. Processo de contratação, briefing e entrega dentro da AutoHub ainda precisa ser implementado.'},
+ autocrm:{name:'AutoCRM',number:'05',type:'RELACIONAMENTO COM CLIENTES',symbol:'C',headline:'Cada cliente importa. Cada conversa também.',desc:'Uma proposta de gestão do relacionamento para registrar contatos, acompanhar negociações e manter o histórico comercial organizado em um só lugar.',problem:'Substituir controles dispersos e dar visibilidade sobre o andamento de cada relacionamento e oportunidade.',features:[['Cadastro de clientes','Informações essenciais reunidas em um perfil.'],['Funil comercial','Visualização das etapas de cada oportunidade.'],['Histórico e próximos passos','Registro de interações e tarefas de acompanhamento.']],steps:[['Cadastre','Registre clientes e oportunidades.'],['Acompanhe','Atualize cada contato conforme a conversa evolui.'],['Organize','Consulte o histórico e planeje as próximas ações.']],audience:'Pequenas equipes comerciais, prestadores de serviços e empresas que precisam acompanhar clientes e propostas.',status:'Demonstração ilustrativa. Cadastro persistente, funil editável, histórico e permissões ainda precisam ser desenvolvidos.'}
+};
+const view=document.getElementById('product-view');
+function render(){const key=location.hash.replace('#produto-','');const p=products[key];if(!p){document.body.classList.remove('product-mode');view.hidden=true;view.innerHTML='';return;}
+document.body.classList.add('product-mode');view.hidden=false;
+const list=a=>a.map(x=>`<article class="product-feature"><b>${x[0]}</b><p>${x[1]}</p></article>`).join('');
+view.innerHTML=`<div class="product-shell"><a class="product-back" href="#catalogo-produtos">← Voltar ao catálogo</a><header class="product-hero"><div><div class="product-kicker">AUTOHUB / ${p.number} — ${p.type}</div><h1>${p.name}</h1><p class="product-desc">${p.desc}</p><div class="product-actions"><a class="btn p" href="#automacoes" data-demo="${key.replace('auto','')}">Ver demonstração →</a><a class="btn" href="#catalogo-produtos">Explorar outros produtos</a></div></div><div class="product-art" aria-label="Composição tipográfica ${p.name}"><strong>${p.symbol}</strong><em>PRODUTO ${p.number} / AUTOHUB</em></div></header><section class="product-section"><div class="product-kicker">O propósito</div><h2>${p.headline}</h2><p class="lead" style="margin-top:24px;margin-bottom:0">${p.problem}</p></section><section class="product-section"><div class="product-kicker">O que está previsto</div><h2>Uma operação mais organizada, etapa por etapa.</h2><div class="product-columns">${list(p.features)}</div><div class="product-note"><strong>Transparência:</strong> ${p.status} Os itens acima descrevem a proposta do produto, não funcionalidades já disponíveis para contratação.</div></section><section class="product-section"><div class="product-kicker">Como a solução deve funcionar</div><h2>Do primeiro passo ao acompanhamento.</h2><div class="product-columns">${list(p.steps)}</div></section><section class="product-section"><div class="product-kicker">Para quem</div><h2>Feito para negócios que precisam de processos mais claros.</h2><p class="lead" style="margin-top:24px;margin-bottom:0">${p.audience}</p></section><div class="product-bottom"><div><div class="product-kicker">AUTOHUB / ${p.name}</div><h2>Quer acompanhar a evolução deste produto?</h2><p class="lead" style="margin:16px 0 0">Veja a demonstração conceitual e conheça os outros produtos do catálogo.</p></div><a class="btn p" href="#automacoes" data-demo="${key.replace('auto','')}">Ver demonstração →</a></div></div>`;
+window.scrollTo({top:0,behavior:'instant'});
+view.querySelectorAll('[data-demo]').forEach(a=>a.addEventListener('click',()=>{const k=a.dataset.demo;setTimeout(()=>{const tab=document.querySelector('.tb[data-t="'+k+'"]');if(tab)tab.click();},80)}));
+}
+window.addEventListener('hashchange',render);render();
+})();
+</script>
+
+</body>
+</html>
